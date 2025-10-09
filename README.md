@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Swetha Siddhantam</h1>
 <h3 align="center">Aspiring Data Engineer specializing in the management of large-scale data through distributed computing.</h3>
-<img align="right" alt="Coding" width="400" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlJAXm1-CPVVG1X7ly-RBNA3eWCPzDHZHnP-0VEg3dzQ&s">
+<!-- <img align="right" alt="Coding" width="400" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlJAXm1-CPVVG1X7ly-RBNA3eWCPzDHZHnP-0VEg3dzQ&s"> -->
 - 🔭 I’m currently working on **Data Engineering Projects**
 
 - 🌱 I’m currently learning **Hadoop,Hive,Cloud tools**
